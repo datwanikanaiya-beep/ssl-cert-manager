@@ -1,0 +1,33 @@
+# Environment / secrets
+.env
+*.env
+
+# Certificates & private keys — NEVER commit these
+certs/
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+
+# ACME account key
+acme-account.key.enc
+
+# Logs
+logs/
+*.log
+
+# Node modules
+node_modules/
+
+# Test coverage
+coverage/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
